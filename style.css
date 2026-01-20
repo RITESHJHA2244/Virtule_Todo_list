@@ -1,0 +1,98 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main container */
+.container {
+    background: #ffffff;
+    padding: 20px 25px;
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    padding: 8px 12px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* List */
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+/* List item */
+li {
+    background: #f1f1f1;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+}
+
+/* Delete button */
+li button.delete {
+    background-color: #dc3545;
+    font-size: 12px;
+    padding: 5px 8px;
+}
+
+li button.delete:hover {
+    background-color: #b52a37;
+}
+
+/* Color box (if used) */
+div {
+    margin-top: 15px;
+    height: 120px;
+    border-radius: 6px;
+}
