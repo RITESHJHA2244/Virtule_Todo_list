@@ -1,98 +1,101 @@
-/* Reset */
+/* RESET */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Body */
+/* BODY */
 body {
-    background: #f4f6f8;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
 }
 
-/* Main container */
+/* CONTAINER */
 .container {
     background: #ffffff;
-    padding: 20px 25px;
-    width: 350px;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 360px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
 }
 
-/* Headings */
+/* TITLE */
 h1 {
     text-align: center;
-    margin-bottom: 15px;
     color: #333;
 }
 
-h3 {
+.subtitle {
     text-align: center;
-    margin-bottom: 10px;
-    color: #555;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
 }
 
-/* Input */
+/* INPUT GROUP */
+.input-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
 input {
-    width: 100%;
-    padding: 8px 10px;
-    margin-bottom: 10px;
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
     border: 1px solid #ccc;
-    border-radius: 5px;
+    outline: none;
     font-size: 14px;
 }
 
-/* Button */
+input:focus {
+    border-color: #667eea;
+}
+
+/* BUTTON */
 button {
-    padding: 8px 12px;
+    padding: 10px 14px;
     border: none;
-    background-color: #007bff;
+    border-radius: 6px;
+    background: #667eea;
     color: white;
-    border-radius: 5px;
     cursor: pointer;
     font-size: 14px;
+    transition: 0.3s;
 }
 
 button:hover {
-    background-color: #0056b3;
+    background: #5563d6;
 }
 
-/* List */
-ul {
+/* LIST */
+.todo-list {
     list-style: none;
-    margin-top: 15px;
+    margin-top: 10px;
 }
 
-/* List item */
-li {
-    background: #f1f1f1;
-    padding: 8px 10px;
-    margin-bottom: 8px;
+.todo-list li {
+    background: #f5f6fa;
+    padding: 10px 12px;
+    border-radius: 6px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-radius: 5px;
+    margin-bottom: 8px;
 }
 
-/* Delete button */
-li button.delete {
-    background-color: #dc3545;
+/* DELETE BUTTON */
+.delete {
+    background: #ff4d4d;
     font-size: 12px;
-    padding: 5px 8px;
+    padding: 6px 8px;
 }
 
-li button.delete:hover {
-    background-color: #b52a37;
-}
-
-/* Color box (if used) */
-div {
-    margin-top: 15px;
-    height: 120px;
-    border-radius: 6px;
+.delete:hover {
+    background: #e63b3b;
 }
