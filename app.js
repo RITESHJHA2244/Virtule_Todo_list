@@ -22,14 +22,14 @@ addBtn.addEventListener("click", () => {
     // Delete button
     const deleteBtn = document.createElement("button");
     deleteBtn.textContent = "✖";
-    deleteBtn.className = "delete";
+    deleteBtn.classList.add("delete");
 
-    // Delete task on click
+    // Delete task
     deleteBtn.addEventListener("click", () => {
         li.remove();
     });
 
-    // Append elements
+    // Append
     li.appendChild(span);
     li.appendChild(deleteBtn);
     taskList.appendChild(li);
