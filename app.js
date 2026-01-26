@@ -1,24 +1,46 @@
-let btn = document.querySelector("button");
-let ul = document.querySelector("ul");
-let inp = document.querySelector("input");
+// Select elements
+const taskInput = document.getElementById("taskInput");
+const addBtn = document.getElementById("addBtn");
+const taskList = document.getElementById("taskList");
 
-btn.addEventListener("click", function () {
-    let item = document.createElement("li");
-    item.innerText = inp.value;
+// Add task
+addBtn.addEventListener("click", () => {
+    const taskText = taskInput.value.trim();
 
-    let delBtn = document.createElement("button");
-    delBtn.innerText = "delete";
-    delBtn.classList.add("delete");
+    if (taskText === "") {
+        alert("Please enter a task");
+        return;
+    }
 
-    item.appendChild(delBtn);
-    ul.appendChild(item);
-    inp.value = "";
+    // Create list item
+    const li = document.createElement("li");
+
+    // Task text
+    const span = document.createElement("span");
+    span.textContent = taskText;
+
+    // Delete button
+    const deleteBtn = document.createElement("button");
+    deleteBtn.textContent = "✖";
+    deleteBtn.className = "delete";
+
+    // Delete task on click
+    deleteBtn.addEventListener("click", () => {
+        li.remove();
+    });
+
+    // Append elements
+    li.appendChild(span);
+    li.appendChild(deleteBtn);
+    taskList.appendChild(li);
+
+    // Clear input
+    taskInput.value = "";
 });
 
-ul.addEventListener("click", function (event) {
-    if (event.target.nodeName == "BUTTON") {
-        let listItem = event.target.parentElement;
-        listItem.remove();
-        console.log("deleted");
+// Add task using Enter key
+taskInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+        addBtn.click();
     }
 });
