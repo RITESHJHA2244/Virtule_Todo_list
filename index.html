@@ -13,23 +13,16 @@
         <p class="subtitle">Plan your day beautifully</p>
 
         <div class="input-group">
-            <input type="text" placeholder="Enter your task">
-            <button>Add</button>
+            <input type="text" id="taskInput" placeholder="Enter your task">
+            <button id="addBtn">Add</button>
         </div>
 
-        <ul class="todo-list">
-            <li>
-                <span>Eat healthy food</span>
-                <button class="delete">✖</button>
-            </li>
-            <li>
-                <span>Study HTML & CSS</span>
-                <button class="delete">✖</button>
-            </li>
+        <ul class="todo-list" id="taskList">
+            <!-- Tasks will be added here -->
         </ul>
     </div>
-    <script scr="app.js"></script>
+
+    <!-- ✅ FIXED src -->
+    <script src="app.js"></script>
 </body>
 </html>
-
-
